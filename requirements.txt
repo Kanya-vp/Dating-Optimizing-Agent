@@ -1,0 +1,13 @@
+streamlit
+langchain-groq
+langgraph
+langchain-core
+duckduckgo-search
+pypdf
+sentence-transformers
+faiss-cpu
+numpy
+langchain-groq 
+langchain-core 
+langgraph 
+langchain
